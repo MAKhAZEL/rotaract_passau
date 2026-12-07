@@ -1,0 +1,33 @@
+.team-grid .team-member .team-header::after {
+  background: rgba(212, 61, 114, 0.38);
+}
+
+.team-grid .team-member {
+  border-bottom: 1px solid rgba(212, 61, 114, 0.16);
+}
+
+.team-grid .team-member .team-header::before {
+  color: #d43d72;
+}
+
+.team-grid .team-member .team-header:focus-visible {
+  outline-color: #d43d72;
+}
+
+.team-grid .team-name {
+  transition: color 180ms ease;
+}
+
+.team-grid .team-member:hover .team-name,
+.team-grid .team-member:focus-within .team-name {
+  color: #b92d60;
+}
+
+.team-grid .team-role {
+  color: #ad3c64;
+}
+
+.team-grid .team-photo {
+  background-color: rgba(212, 61, 114, 0.08);
+  background-image: linear-gradient(145deg, rgba(212, 61, 114, 0.14), transparent 64%);
+}

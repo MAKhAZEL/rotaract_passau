@@ -1,0 +1,322 @@
+.home-restored .hero {
+  display: block;
+  min-height: 100svh;
+  padding: 0;
+  overflow: visible;
+}
+
+.home-hero-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: 3.2rem;
+  box-sizing: border-box;
+  min-height: 100svh;
+  padding: 8rem clamp(1.25rem, 4vw, 4rem) 5.5rem;
+  isolation: isolate;
+  background: var(--paper, #f7f4eb);
+}
+
+.home-restored .hero.is-scroll-driven {
+  height: 200svh;
+  min-height: 0;
+  overflow: visible;
+}
+
+.home-restored .hero.is-scroll-driven .home-hero-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: min(940px, 100svh);
+  overflow: clip;
+}
+
+.home-restored .hero-copy {
+  max-width: 760px;
+}
+
+.home-restored .hero-title {
+  margin-bottom: 1.2rem;
+  color: #d43d72;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(3.2rem, 7vw, 7.25rem);
+  font-weight: 900;
+  letter-spacing: -0.09em;
+  line-height: 0.82;
+  text-transform: uppercase;
+}
+
+.home-restored .hero-title span {
+  display: block;
+}
+
+.home-restored .hero-side {
+  position: relative;
+  min-width: 0;
+  min-height: 460px;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background: #f0c9d1;
+  box-shadow: 0 18px 38px rgba(17, 17, 17, 0.12);
+}
+
+.home-restored .hero-side .home-board-image {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 52%;
+}
+
+.home-restored .hero.is-scroll-driven .hero-side {
+  transform: translate3d(var(--home-image-x, 0px), 0, 0)
+    scale(var(--home-image-scale, 1));
+  transition: none;
+  will-change: transform;
+}
+
+.home-restored .hero.is-scroll-driven .hero-copy {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  transform: translate3d(var(--home-copy-x, 0px), 0, 0)
+    scale(var(--home-copy-scale, 1));
+  transform-origin: left top;
+  will-change: transform;
+}
+
+.home-restored .hero.is-scroll-driven .hero-copy::before {
+  position: absolute;
+  z-index: -1;
+  inset: -1.25rem;
+  border-radius: 1.25rem;
+  background: var(--paper, #f7f4eb);
+  box-shadow: 0 12px 32px rgba(17, 17, 17, 0.08);
+  content: "";
+  opacity: var(--home-copy-surface-opacity, 0);
+  pointer-events: none;
+}
+
+.home-restored .hero-side::before,
+.home-restored .hero-side::after {
+  z-index: 1;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.home-restored .hero-side-ring {
+  z-index: 1;
+  border-color: rgba(212, 61, 114, 0.4);
+}
+
+.home-restored .hero-side-badge {
+  z-index: 2;
+  background: rgba(17, 17, 17, 0.42);
+}
+
+.home-restored .statement,
+.home-restored .identity,
+.home-restored .closing {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.home-restored .statement .eyebrow {
+  margin-bottom: 1.1rem;
+}
+
+.home-restored .statement h2 {
+  max-width: 880px;
+}
+
+.home-restored .identity {
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.home-restored .identity-card {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.home-restored .identity-card h3 {
+  margin: 0;
+}
+
+.home-restored .identity-card p {
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.home-inline-link {
+  display: inline-flex;
+  margin-top: 1.25rem;
+  color: var(--accent);
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+.home-restored .home-activities-text {
+  max-width: 560px;
+  margin-top: 1.2rem;
+  color: #fff;
+}
+
+.home-restored .event-grid > a {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 170px;
+  padding: 24px;
+  display: flex;
+  align-items: end;
+  box-sizing: border-box;
+  border: 1px solid rgba(247, 244, 235, 0.16);
+  border-radius: 1rem;
+  background: #38233a;
+  color: var(--paper);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 180ms ease;
+}
+
+.home-restored .event-grid > a::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 12, 22, 0.05) 15%, rgba(20, 12, 22, 0.78) 100%);
+  content: "";
+}
+
+.home-restored .event-grid > a img {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 240ms ease;
+}
+
+.home-restored .event-grid > a span {
+  position: relative;
+  z-index: 1;
+}
+
+.home-restored .event-grid > a:hover {
+  transform: translateY(-3px);
+}
+
+.home-restored .event-grid > a:hover img {
+  transform: scale(1.04);
+}
+
+.home-restored .event-grid > a:focus-visible,
+.home-inline-link:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.home-restored .closing-card {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .home-hero-stage,
+  .home-restored .identity {
+    grid-template-columns: 1fr;
+  }
+
+  .home-restored .hero-side {
+    min-height: 360px;
+  }
+
+  .home-restored .hero.is-scroll-driven {
+    height: auto;
+    min-height: 100svh;
+  }
+
+  .home-restored .hero.is-scroll-driven .home-hero-stage {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 100svh;
+    overflow: visible;
+  }
+
+  .home-restored .hero.is-scroll-driven .hero-side,
+  .home-restored .hero.is-scroll-driven .hero-copy {
+    transform: none;
+    will-change: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-restored .hero {
+    gap: 2rem;
+  }
+
+  .home-hero-stage {
+    gap: 2rem;
+    padding: 8rem 1.25rem 5rem;
+  }
+
+  .home-restored .hero-title {
+    font-size: clamp(2.8rem, 12vw, 4.6rem);
+  }
+
+  .home-restored .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-restored .button {
+    width: 100%;
+  }
+
+  .home-restored .identity {
+    gap: 2rem;
+  }
+
+  .home-restored .hero-side {
+    min-height: min(70svh, 420px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-restored .hero {
+    height: auto;
+    min-height: 100svh;
+  }
+
+  .home-restored .event-grid > a,
+  .home-restored .event-grid > a img {
+    transition: none;
+  }
+
+  .home-restored .event-grid > a:hover {
+    transform: none;
+  }
+
+  .home-restored .event-grid > a:hover img {
+    transform: none;
+  }
+
+  .home-restored .hero.is-scroll-driven .home-hero-stage {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 100svh;
+    overflow: visible;
+  }
+
+  .home-restored .hero.is-scroll-driven .hero-side,
+  .home-restored .hero.is-scroll-driven .hero-copy {
+    transform: none;
+    will-change: auto;
+  }
+}

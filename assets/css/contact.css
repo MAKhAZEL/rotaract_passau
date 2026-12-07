@@ -1,0 +1,382 @@
+.contact-page {
+  --contact-ink: #111;
+  --contact-pink: #d43d72;
+  --contact-blush: #f0c9d1;
+  --contact-paper: #fff;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  overflow: hidden;
+  background: var(--contact-paper);
+  color: var(--contact-ink);
+}
+
+.contact-page section {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.contact-page h1,
+.contact-page h2,
+.contact-page p {
+  margin: 0;
+  color: inherit;
+}
+
+.contact-page .contact-hero {
+  position: relative;
+  min-height: min(850px, 100svh);
+  padding: clamp(8rem, 14vh, 10.5rem) clamp(1.25rem, 6vw, 6rem) 5rem !important;
+  justify-content: flex-start !important;
+  isolation: isolate;
+  background: #fff;
+}
+
+.contact-kicker,
+.contact-section-kicker,
+.contact-method-label,
+.contact-hero-index,
+.contact-instagram-handle {
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.17em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.contact-kicker,
+.contact-section-kicker {
+  color: var(--contact-pink) !important;
+}
+
+.contact-title {
+  position: absolute;
+  top: clamp(11rem, 20vh, 15rem);
+  left: clamp(1rem, 5.7vw, 6rem);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  margin: 0;
+  color: var(--contact-ink) !important;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(6rem, 19vw, 17.5rem) !important;
+  font-weight: 900;
+  line-height: 0.73 !important;
+  letter-spacing: -0.105em !important;
+  text-transform: uppercase;
+}
+
+.contact-title span:last-child {
+  align-self: flex-end;
+  margin-right: 0.1em;
+}
+
+.contact-hero-note {
+  position: absolute;
+  right: clamp(1.25rem, 9vw, 9rem);
+  bottom: clamp(6rem, 14vh, 9rem);
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 25rem);
+  align-items: start;
+  gap: 1rem;
+  width: min(48vw, 34rem);
+  padding: clamp(1.3rem, 2.5vw, 2rem);
+  background: var(--contact-blush);
+}
+
+.contact-note-mark {
+  color: var(--contact-pink);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.contact-hero-note p {
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-size: clamp(0.96rem, 1.3vw, 1.12rem);
+  line-height: 1.7;
+}
+
+.contact-hero-index {
+  position: absolute;
+  bottom: 2.25rem;
+  left: clamp(1.25rem, 6vw, 6rem);
+  color: #6d6865 !important;
+}
+
+.contact-details {
+  padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 8vw, 9rem) clamp(6rem, 12vw, 10rem) !important;
+  background: #f7f5f0;
+}
+
+.contact-details-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1360px;
+  margin: 0 auto clamp(3rem, 6vw, 5.5rem);
+}
+
+.contact-section-kicker {
+  margin-bottom: 1rem !important;
+}
+
+.contact-details-heading h2 {
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(3.2rem, 8vw, 8rem) !important;
+  font-weight: 900;
+  line-height: 0.82 !important;
+  letter-spacing: -0.09em !important;
+}
+
+.contact-methods {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.8fr);
+  align-items: stretch;
+  gap: clamp(2rem, 8vw, 8rem);
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.contact-email-list {
+  min-width: 0;
+}
+
+.contact-method-label {
+  margin-bottom: 1rem !important;
+  color: var(--contact-pink) !important;
+}
+
+.contact-email-link {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  min-height: 76px;
+  padding: 1.05rem 0;
+  border-top: 1px solid rgba(17, 17, 17, 0.26);
+  color: var(--contact-ink);
+  font-size: clamp(1.2rem, 2.2vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.2;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.contact-email-link:last-child {
+  border-bottom: 1px solid rgba(17, 17, 17, 0.26);
+}
+
+.contact-email-link:hover,
+.contact-email-link:focus-visible {
+  color: var(--contact-pink);
+  text-decoration-color: currentColor;
+}
+
+.contact-email-link:focus-visible,
+.contact-instagram:focus-visible {
+  outline: 3px solid var(--contact-pink);
+  outline-offset: 5px;
+}
+
+.contact-link-arrow {
+  flex: 0 0 auto;
+  color: var(--contact-pink);
+  font-size: 1.2rem;
+  transition: transform 0.2s ease;
+}
+
+.contact-email-link:hover .contact-link-arrow,
+.contact-email-link:focus-visible .contact-link-arrow {
+  transform: translate(3px, -3px);
+}
+
+.contact-instagram {
+  position: relative;
+  display: flex;
+  min-height: 300px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: clamp(1.4rem, 2.5vw, 2rem);
+  background: var(--contact-pink);
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.contact-instagram:hover {
+  transform: translateY(-5px);
+  background: #bd2b60;
+}
+
+.contact-instagram:focus-visible {
+  outline-color: var(--contact-ink);
+}
+
+.contact-instagram-top {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.contact-instagram .contact-method-label {
+  color: #fff !important;
+}
+
+.contact-instagram-icon {
+  width: 2rem;
+  height: 2rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+.contact-instagram-icon .contact-instagram-dot {
+  fill: currentColor;
+  stroke: none;
+}
+
+.contact-instagram-title {
+  max-width: 9ch;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(2.3rem, 4vw, 4rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.08em;
+}
+
+.contact-instagram-handle {
+  align-self: flex-end;
+  margin-top: 1.4rem;
+  text-align: right;
+}
+
+.contact-instagram-arrow {
+  position: absolute;
+  right: clamp(1.4rem, 2.5vw, 2rem);
+  bottom: clamp(1.4rem, 2.5vw, 2rem);
+  font-size: 1.6rem;
+}
+
+@media (max-width: 900px) {
+  .contact-page .contact-hero {
+    min-height: 760px;
+    min-height: min(840px, 100svh);
+  }
+
+  .contact-title {
+    top: 23%;
+    font-size: clamp(6rem, 19vw, 11rem) !important;
+  }
+
+  .contact-hero-note {
+    right: 7%;
+    bottom: 14%;
+    width: min(66vw, 33rem);
+  }
+
+  .contact-methods {
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 0.7fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-page .contact-hero {
+    min-height: 700px;
+    min-height: min(790px, max(700px, 100svh));
+    padding: 7.4rem 1.15rem 4.5rem !important;
+  }
+
+  .contact-kicker {
+    max-width: 18rem;
+    font-size: 0.57rem;
+  }
+
+  .contact-title {
+    top: 24%;
+    left: 1rem;
+    font-size: clamp(3.5rem, 19vw, 7rem) !important;
+    line-height: 0.79 !important;
+    letter-spacing: -0.1em !important;
+  }
+
+  .contact-hero-note {
+    right: 1.15rem;
+    bottom: 13%;
+    grid-template-columns: 1.7rem minmax(0, 1fr);
+    gap: 0.65rem;
+    width: min(83vw, 24rem);
+    padding: 1rem;
+  }
+
+  .contact-note-mark {
+    font-size: 1.5rem;
+  }
+
+  .contact-hero-note p {
+    font-size: 0.9rem;
+  }
+
+  .contact-hero-index {
+    bottom: 1.5rem;
+    left: 1.15rem;
+    font-size: 0.57rem;
+  }
+
+  .contact-details {
+    padding: 5rem 1.2rem 5.5rem !important;
+  }
+
+  .contact-details-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 2.5rem;
+  }
+
+  .contact-details-heading h2 {
+    font-size: clamp(3rem, 14vw, 5.5rem) !important;
+  }
+
+  .contact-methods {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .contact-email-link {
+    min-height: 68px;
+    font-size: clamp(1.05rem, 5.1vw, 1.5rem);
+  }
+
+  .contact-instagram {
+    min-height: 260px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-page *,
+  .contact-page *::before,
+  .contact-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

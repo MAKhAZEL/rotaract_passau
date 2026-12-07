@@ -1,0 +1,1216 @@
+.work-page {
+  --work-pink: #d43d72;
+  --work-blush: #f0c9d1;
+  --work-pale: #fbe9ee;
+  --work-soft: #f7dce4;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  overflow: clip;
+  background: #fff;
+  color: #111;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+}
+
+.work-page section {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.work-page h1,
+.work-page h2,
+.work-page h3,
+.work-page p {
+  color: inherit;
+}
+
+.work-page .work-title,
+.work-page .work-feature-title,
+.work-page .work-projects-heading h2,
+.work-page .work-art-title,
+.work-page .work-project-title,
+.work-page .work-outro h2 {
+  color: var(--work-pink) !important;
+}
+
+.work-page .work-kicker,
+.work-page .work-section-kicker,
+.work-page .work-project-cta,
+.work-page .work-scroll-link {
+  color: var(--work-pink);
+}
+
+.work-page .work-hero {
+  position: relative;
+  min-height: min(940px, 100svh);
+  padding: 0 !important;
+  justify-content: flex-start !important;
+  isolation: isolate;
+  background: #fff;
+}
+
+.work-hero-stage {
+  position: relative;
+  min-height: inherit;
+  box-sizing: border-box;
+  padding: clamp(8rem, 13vh, 10rem) clamp(1.25rem, 4.6vw, 5rem) 5.5rem;
+  isolation: isolate;
+  background: #fff;
+}
+
+.work-hero.is-scroll-driven {
+  height: 200svh;
+  min-height: 0;
+  overflow: visible;
+}
+
+.work-hero.is-scroll-driven .work-hero-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: min(940px, 100svh);
+  overflow: clip;
+  padding: clamp(8rem, 13vh, 10rem) clamp(1.25rem, 4.6vw, 5rem) 5.5rem;
+}
+
+.work-kicker,
+.work-hero-note,
+.work-scroll-link,
+.work-section-kicker,
+.work-project-meta,
+.work-feature-label,
+.work-project-cta {
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.work-kicker {
+  z-index: 5 !important;
+  font-size: 0.68rem;
+  line-height: 1.4;
+}
+
+.work-title {
+  position: absolute;
+  z-index: 3 !important;
+  top: clamp(9.5rem, 18vh, 13rem);
+  left: clamp(1.25rem, 4.6vw, 5rem);
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  margin: 0;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(5.4rem, 15.2vw, 14.5rem) !important;
+  font-weight: 900;
+  line-height: 0.73 !important;
+  letter-spacing: -0.105em !important;
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+
+.work-title span:nth-child(2) {
+  margin-left: 0.06em;
+}
+
+.work-title span:nth-child(3) {
+  margin-left: 0.16em;
+}
+
+.work-stack {
+  position: absolute;
+  z-index: 5;
+  top: 21%;
+  right: clamp(1.5rem, 4vw, 3rem);
+  width: min(36vw, 510px);
+  height: min(52vw, 700px);
+  pointer-events: none;
+}
+
+.work-stack-card {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 55%;
+  height: 66%;
+  padding: clamp(0.8rem, 1.6vw, 1.35rem);
+  text-decoration: none;
+  pointer-events: auto;
+  transition: transform 0.35s cubic-bezier(0.2, 0.75, 0.3, 1);
+}
+
+.work-stack-card > span:first-child {
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-size: clamp(0.55rem, 0.76vw, 0.72rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.work-stack-card > span:last-child {
+  align-self: flex-end;
+  font-size: clamp(1.4rem, 3vw, 3rem);
+}
+
+.work-stack-card-food {
+  top: 0;
+  right: 0;
+  color: var(--work-pink);
+  background: var(--work-soft);
+  transform: rotate(10deg);
+}
+
+.work-stack-card-blood {
+  top: 11%;
+  right: 16%;
+  color: var(--work-pink);
+  background: var(--work-blush);
+  transform: rotate(-7deg);
+}
+
+.work-stack-card-party {
+  top: 23%;
+  right: 31%;
+  color: var(--work-pink);
+  background: #fff;
+  transform: rotate(3deg);
+}
+
+.work-stack-card-food:hover,
+.work-stack-card-food:focus-visible {
+  transform: translateY(-8px) rotate(13deg);
+}
+
+.work-stack-card-blood:hover,
+.work-stack-card-blood:focus-visible {
+  transform: translateY(-8px) rotate(-10deg);
+}
+
+.work-stack-card-party:hover,
+.work-stack-card-party:focus-visible {
+  transform: translateY(-8px) rotate(6deg);
+}
+
+.work-stack-card:focus-visible,
+.work-feature:focus-visible,
+.work-project-link:focus-visible,
+.work-outro-link:focus-visible,
+.work-scroll-link:focus-visible {
+  outline: 3px solid var(--work-pink);
+  outline-offset: 5px;
+}
+
+.work-feature {
+  position: absolute;
+  z-index: 2;
+  isolation: isolate;
+  top: 23%;
+  right: clamp(16rem, 27vw, 26rem);
+  display: block;
+  width: clamp(250px, 31vw, 440px);
+  aspect-ratio: 0.79;
+  color: var(--work-pink);
+  background: var(--work-blush);
+  text-decoration: none;
+  transform: rotate(2deg);
+  transition: transform 0.4s cubic-bezier(0.2, 0.75, 0.3, 1);
+}
+
+.work-feature:hover,
+.work-feature:focus-visible {
+  transform: rotate(0) translateY(-5px);
+}
+
+.work-feature img {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 52%;
+  filter: none;
+  transition: filter 0.4s ease, transform 0.6s ease;
+}
+
+.work-feature:hover img {
+  filter: none;
+  transform: scale(1.025);
+}
+
+.work-hero.is-scroll-driven .work-feature {
+  transform: translate3d(var(--work-image-x, 0px), 0, 0)
+    scale(var(--work-image-scale, 1))
+    rotate(var(--work-image-rotation, 2deg));
+  transition: none;
+  will-change: transform;
+}
+
+.work-hero.is-scroll-driven .work-title {
+  transform: translate3d(var(--work-title-x, 0px), 0, 0)
+    scale(var(--work-title-scale, 1));
+  transform-origin: left top;
+  will-change: transform;
+}
+
+.work-hero.is-scroll-driven .work-kicker {
+  transform: translate3d(var(--work-kicker-x, 0px), 0, 0);
+}
+
+.work-hero.is-scroll-driven .work-hero-note {
+  transform: translate3d(var(--work-note-x, 0px), 0, 0);
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .work-hero.is-scroll-driven .work-stack {
+    transform: scale(var(--work-stack-scale, 1));
+    transform-origin: top right;
+  }
+}
+
+.work-feature-caption {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  padding: 3rem 1.25rem 1.2rem;
+  background: linear-gradient(transparent, rgba(240, 201, 209, 0.98));
+}
+
+.work-feature-caption > span:first-child {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.work-feature-label {
+  font-size: 0.58rem;
+  line-height: 1.4;
+}
+
+.work-feature-title {
+  font-size: clamp(1.4rem, 2.3vw, 2.3rem);
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
+.work-feature-arrow {
+  flex: 0 0 auto;
+  font-size: 1.6rem;
+}
+
+.work-hero-note {
+  position: absolute;
+  bottom: 5.2rem;
+  left: clamp(1.25rem, 4.6vw, 5rem);
+  max-width: 20rem;
+  font-size: 0.63rem;
+  line-height: 1.65;
+}
+
+.work-scroll-link {
+  position: absolute;
+  right: clamp(1.25rem, 4.6vw, 5rem);
+  bottom: 5.2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 1.1rem;
+  color: #111;
+  font-size: 0.63rem;
+  text-decoration: none;
+}
+
+.work-scroll-link span:last-child {
+  font-size: 1.2rem;
+  transition: transform 0.25s ease;
+}
+
+.work-scroll-link:hover span:last-child {
+  transform: translateY(4px);
+}
+
+.work-projects {
+  padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 6.5vw, 7rem) clamp(5rem, 10vw, 9rem) !important;
+  background: #f7f5f0;
+}
+
+.work-projects-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 3rem;
+  max-width: 1440px;
+  margin: 0 auto clamp(4rem, 8vw, 7rem);
+}
+
+.work-section-kicker {
+  margin-bottom: 1.2rem;
+  font-size: 0.65rem;
+  line-height: 1.5;
+}
+
+.work-projects-heading h2 {
+  max-width: 880px;
+  margin: 0;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(2.8rem, 6.5vw, 6.5rem) !important;
+  line-height: 0.86 !important;
+  letter-spacing: -0.09em !important;
+}
+
+.work-projects-intro {
+  flex: 0 1 21rem;
+  margin: 0 0 0.25rem;
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.work-project-list {
+  display: grid;
+  gap: clamp(4.5rem, 9vw, 8.5rem);
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.work-project {
+  scroll-margin-top: 5rem;
+}
+
+.work-project-party {
+  width: 88%;
+}
+
+.work-project-blood {
+  width: 78%;
+  margin-left: 19%;
+}
+
+.work-project-food {
+  width: 84%;
+  margin-left: 5%;
+}
+
+.work-project-action {
+  width: 87%;
+  margin-left: 11%;
+}
+
+.work-project-bingo {
+  width: 76%;
+  margin-left: 0;
+}
+
+.work-project-dinner {
+  width: 88%;
+  margin-left: 12%;
+}
+
+.work-project-picnic {
+  width: 82%;
+  margin-left: 4%;
+}
+
+.work-project-talks {
+  width: 86%;
+  margin-left: 14%;
+}
+
+.work-project-nikolaus {
+  width: 82%;
+  margin-left: 3%;
+}
+
+.work-project-dult {
+  width: 88%;
+  margin-left: 10%;
+}
+
+.work-project-hsg {
+  width: 82%;
+  margin-left: 2%;
+}
+
+.work-project-donation {
+  width: 86%;
+  margin-left: 12%;
+}
+
+.work-project-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(250px, 0.92fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  color: inherit;
+  text-decoration: none;
+}
+
+.work-project-blood .work-project-link {
+  grid-template-columns: minmax(250px, 0.9fr) minmax(0, 1.1fr);
+}
+
+.work-project-blood .work-project-art,
+.work-project-action .work-project-art,
+.work-project-dinner .work-project-art,
+.work-project-talks .work-project-art {
+  order: 2;
+}
+
+.work-project-art {
+  position: relative;
+  display: flex;
+  min-height: clamp(330px, 40vw, 560px);
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: clamp(1.2rem, 3vw, 2.4rem);
+  transition: transform 0.4s cubic-bezier(0.2, 0.75, 0.3, 1);
+}
+
+.work-project-party .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-pale);
+  transform: rotate(-1.5deg);
+}
+
+.work-project-blood .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-blush);
+  transform: rotate(1.2deg);
+}
+
+.work-project-food .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-soft);
+  transform: rotate(-1deg);
+}
+
+.work-project-action .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-blush);
+  transform: rotate(1deg);
+}
+
+.work-project-bingo .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-pale);
+  transform: rotate(-1deg);
+}
+
+.work-project-dinner .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-soft);
+  transform: rotate(1.2deg);
+}
+
+.work-project-picnic .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-blush);
+  transform: rotate(-1.2deg);
+}
+
+.work-project-talks .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-pale);
+  transform: rotate(1deg);
+}
+
+.work-project-nikolaus .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-blush);
+  transform: rotate(-1deg);
+}
+
+.work-project-dult .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-soft);
+  transform: rotate(1deg);
+}
+
+.work-project-hsg .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-pale);
+  transform: rotate(-1deg);
+}
+
+.work-project-donation .work-project-art {
+  color: var(--work-pink);
+  background: var(--work-blush);
+  transform: rotate(1deg);
+}
+
+.work-project-art--photo {
+  isolation: isolate;
+}
+
+.work-art-photo {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.work-project-art--photo .work-art-index,
+.work-project-art--photo .work-art-stamp,
+.work-project-art--photo .work-art-title {
+  background: rgba(251, 233, 238, 0.94);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.work-project-art--photo .work-art-index,
+.work-project-art--photo .work-art-stamp {
+  padding: 0.35rem 0.5rem;
+}
+
+.work-project-art--photo .work-art-title {
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.08em 0.12em;
+}
+
+.work-art-photo-detail {
+  position: absolute;
+  z-index: 2;
+  left: 1rem;
+  bottom: 1rem;
+  width: 32%;
+  height: 24%;
+  border: 5px solid var(--work-pale);
+  object-fit: cover;
+  transform: rotate(2deg);
+}
+
+.work-project-link:hover .work-project-art {
+  transform: rotate(0) translateY(-6px);
+}
+
+.work-art-index,
+.work-art-stamp,
+.work-art-date {
+  position: relative;
+  z-index: 1;
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.work-art-title {
+  position: relative;
+  z-index: 1;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(2.9rem, 7.2vw, 7.2rem);
+  font-weight: 900;
+  line-height: 0.79;
+  letter-spacing: -0.1em;
+}
+
+.work-project-party .work-art-title {
+  font-size: clamp(2.7rem, 6.5vw, 6.5rem);
+}
+
+.work-project-blood .work-art-title {
+  font-size: clamp(2.8rem, 6.3vw, 6.2rem);
+}
+
+.work-art-stamp {
+  align-self: flex-end;
+  text-align: right;
+}
+
+.work-art-date {
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(17, 17, 17, 0.45);
+}
+
+.work-project-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem 0;
+}
+
+.work-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  width: 100%;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(17, 17, 17, 0.3);
+  font-size: 0.59rem;
+  line-height: 1.6;
+}
+
+.work-project-meta span:last-child {
+  color: #5d5b56;
+}
+
+.work-project-title {
+  margin: 1.4rem 0 1rem;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(2rem, 3.8vw, 4.2rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.08em;
+  text-transform: uppercase;
+}
+
+.work-project-description {
+  max-width: 42ch;
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.work-project-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid currentColor;
+  font-size: 0.62rem;
+}
+
+.work-project-cta span:last-child {
+  font-size: 1rem;
+  transition: transform 0.25s ease;
+}
+
+.work-project-link:hover .work-project-cta span:last-child {
+  transform: translate(3px, -3px);
+}
+
+.work-project:target .work-project-art {
+  outline: 3px solid var(--work-pink);
+  outline-offset: 7px;
+}
+
+.work-page .work-outro {
+  min-height: 540px !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 8vw, 9rem) !important;
+  color: var(--work-pink);
+  background: var(--work-pale);
+}
+
+.work-outro .work-section-kicker {
+  color: var(--work-pink);
+}
+
+.work-outro h2 {
+  max-width: 1000px;
+  margin: 0;
+  font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(3.5rem, 10vw, 10rem) !important;
+  line-height: 0.8 !important;
+  letter-spacing: -0.1em !important;
+}
+
+.work-outro-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.6rem;
+  margin-top: 2.5rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid rgba(212, 61, 114, 0.7);
+  color: var(--work-pink);
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.work-outro-link span:last-child {
+  font-size: 1.3rem;
+  transition: transform 0.25s ease;
+}
+
+.work-outro-link:hover span:last-child {
+  transform: translate(4px, -4px);
+}
+
+@media (max-width: 900px) {
+  .work-page .work-hero {
+    min-height: 840px;
+    min-height: min(900px, 100svh);
+  }
+
+  .work-hero-stage {
+    padding-top: clamp(7.5rem, 12vh, 9rem);
+  }
+
+  .work-hero.is-scroll-driven .work-hero-stage {
+    min-height: min(900px, 100svh);
+    padding: clamp(7.5rem, 12vh, 9rem) clamp(1.25rem, 4.6vw, 5rem) 5.5rem;
+  }
+
+  .work-title {
+    top: 19%;
+    font-size: clamp(5rem, 16vw, 9rem) !important;
+  }
+
+  .work-stack {
+    top: 28%;
+    right: 0;
+    width: 42vw;
+    height: 64vw;
+  }
+
+  .work-feature {
+    top: 30%;
+    right: 12%;
+    width: clamp(240px, 37vw, 355px);
+  }
+
+  .work-projects-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .work-projects-intro {
+    max-width: 34rem;
+  }
+
+  .work-project-party,
+  .work-project-blood,
+  .work-project-food,
+  .work-project-action,
+  .work-project-bingo,
+  .work-project-dinner,
+  .work-project-picnic,
+  .work-project-talks,
+  .work-project-nikolaus,
+  .work-project-dult,
+  .work-project-hsg,
+  .work-project-donation {
+    width: 92%;
+    margin-left: 4%;
+  }
+
+  .work-project-link,
+  .work-project-blood .work-project-link {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .work-page .work-hero {
+    min-height: 820px;
+    min-height: min(870px, max(820px, 100svh));
+  }
+
+  .work-hero-stage {
+    padding: 7.2rem 1.15rem 4.5rem;
+  }
+
+  .work-kicker {
+    max-width: 17rem;
+    font-size: 0.58rem;
+  }
+
+  .work-title {
+    top: 22%;
+    left: 1rem;
+    font-size: clamp(3.2rem, 16.5vw, 6.3rem) !important;
+    line-height: 0.8 !important;
+    letter-spacing: -0.1em !important;
+  }
+
+  .work-title span:nth-child(2) {
+    margin-left: 0;
+  }
+
+  .work-title span:nth-child(3) {
+    margin-left: 0.05em;
+  }
+
+  .work-stack {
+    top: 37%;
+    right: 0;
+    width: 58vw;
+    height: 76vw;
+  }
+
+  .work-stack-card {
+    width: 80%;
+    height: 64%;
+    padding: 0.65rem;
+  }
+
+  .work-stack-card-food,
+  .work-stack-card-blood,
+  .work-stack-card-party {
+    right: 0;
+  }
+
+  .work-stack-card > span:first-child {
+    display: none;
+  }
+
+  .work-stack-card::before {
+    position: absolute;
+    top: 0.55rem;
+    right: 0.5rem;
+    content: "EP. " attr(data-episode);
+    font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+    font-size: 0.48rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+  }
+
+  .work-stack-card > span:last-child {
+    font-size: 1.5rem;
+  }
+
+  .work-feature {
+    top: 41%;
+    right: 13%;
+    width: min(52vw, 290px);
+  }
+
+  .work-hero.is-scroll-driven {
+    height: auto;
+    min-height: min(870px, max(820px, 100svh));
+  }
+
+  .work-hero.is-scroll-driven .work-hero-stage {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: inherit;
+    overflow: visible;
+    padding: 7.2rem 1.15rem 4.5rem;
+  }
+
+  .work-feature-caption {
+    gap: 0.5rem;
+    padding: 2.4rem 0.75rem 0.75rem;
+  }
+
+  .work-feature-label {
+    font-size: 0.48rem;
+  }
+
+  .work-feature-title {
+    font-size: 1.25rem;
+  }
+
+  .work-feature-arrow {
+    font-size: 1.2rem;
+  }
+
+  .work-hero-note {
+    bottom: 4.5rem;
+    left: 1.15rem;
+    max-width: 11rem;
+    font-size: 0.53rem;
+  }
+
+  .work-scroll-link {
+    right: 1.15rem;
+    bottom: 4.5rem;
+    gap: 0.5rem;
+    font-size: 0.52rem;
+  }
+
+  .work-projects {
+    padding: 5rem 1.2rem !important;
+  }
+
+  .work-projects-heading {
+    margin-bottom: 3.5rem;
+  }
+
+  .work-projects-heading h2 {
+    font-size: clamp(2.65rem, 13vw, 4.6rem) !important;
+  }
+
+  .work-projects-intro {
+    font-size: 0.9rem;
+  }
+
+  .work-project-list {
+    gap: 4rem;
+  }
+
+  .work-project-party,
+  .work-project-blood,
+  .work-project-food,
+  .work-project-action,
+  .work-project-bingo,
+  .work-project-dinner,
+  .work-project-picnic,
+  .work-project-talks,
+  .work-project-nikolaus,
+  .work-project-dult,
+  .work-project-hsg,
+  .work-project-donation {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .work-project-link,
+  .work-project-blood .work-project-link {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .work-project-art,
+  .work-project-blood .work-project-art,
+  .work-project-action .work-project-art,
+  .work-project-dinner .work-project-art,
+  .work-project-talks .work-project-art {
+    order: 0;
+    min-height: min(108vw, 440px);
+  }
+
+  .work-art-title,
+  .work-project-party .work-art-title,
+  .work-project-blood .work-art-title {
+    font-size: clamp(3.7rem, 17vw, 6.5rem);
+  }
+
+  .work-project-bingo .work-art-title {
+    font-size: clamp(2rem, 9vw, 3.6rem);
+  }
+
+  .work-project-copy {
+    padding-top: 0;
+  }
+
+  .work-project-meta {
+    font-size: 0.54rem;
+  }
+
+  .work-project-title {
+    margin-top: 1.1rem;
+    overflow-wrap: anywhere;
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
+  }
+
+  .work-project-description {
+    font-size: 0.95rem;
+  }
+
+  .work-page .work-outro {
+    min-height: 450px !important;
+    padding: 5rem 1.3rem !important;
+  }
+
+  .work-outro h2 {
+    font-size: clamp(3rem, 13vw, 5.5rem) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .work-page *,
+  .work-page *::before,
+  .work-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+  .work-projects.is-horizontal {
+    position: relative;
+    display: block;
+    height: calc(100svh + var(--work-horizontal-distance, 0px));
+    min-height: 0;
+    padding: 0 !important;
+    overflow: clip;
+  }
+
+  .work-projects-stage {
+    position: sticky;
+    top: 0;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: clamp(1.25rem, 3vh, 2.5rem);
+    box-sizing: border-box;
+    width: 100%;
+    height: 100svh;
+    padding: clamp(6rem, 11vh, 8rem) clamp(1.25rem, 6.5vw, 7rem) 2rem;
+    overflow: hidden;
+  }
+
+  .work-projects.is-horizontal .work-projects-heading {
+    align-items: end;
+    gap: 2rem;
+    margin: 0;
+  }
+
+  .work-projects.is-horizontal .work-projects-heading h2 {
+    max-width: 720px;
+    font-size: clamp(2.5rem, 5vw, 5.5rem) !important;
+  }
+
+  .work-projects.is-horizontal .work-projects-intro {
+    flex-basis: 19rem;
+    font-size: 0.86rem;
+  }
+
+  .work-projects-viewport {
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .work-projects.is-horizontal .work-project-list {
+    display: flex;
+    align-items: stretch;
+    gap: clamp(2rem, 5vw, 5rem);
+    width: max-content;
+    max-width: none;
+    height: 100%;
+    margin: 0;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .work-projects.is-horizontal .work-project {
+    flex: 0 0 min(78vw, 1120px);
+    width: min(78vw, 1120px);
+    height: 100%;
+    margin: 0;
+    scroll-margin: 0;
+  }
+
+  .work-projects.is-horizontal .work-project-link,
+  .work-projects.is-horizontal .work-project-blood .work-project-link {
+    grid-template-columns: minmax(0, 1.05fr) minmax(250px, 0.95fr);
+    align-items: center;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    height: 100%;
+  }
+
+  .work-projects.is-horizontal .work-project-blood .work-project-art,
+  .work-projects.is-horizontal .work-project-action .work-project-art,
+  .work-projects.is-horizontal .work-project-dinner .work-project-art,
+  .work-projects.is-horizontal .work-project-talks .work-project-art {
+    order: 0;
+  }
+
+  .work-projects.is-horizontal .work-project-art {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 0;
+    height: min(64vh, 620px);
+  }
+
+  .work-projects.is-horizontal .work-art-title {
+    font-size: clamp(2.4rem, 4.2vw, 4.6rem);
+  }
+
+  .work-projects.is-horizontal .work-project-copy {
+    padding: 1rem 0;
+  }
+}
+
+@media (min-width: 761px) and (prefers-reduced-motion: reduce) {
+  .work-projects-viewport {
+    overflow: visible;
+  }
+}
+
+@media (max-width: 760px) {
+  .work-stack {
+    top: 37%;
+    right: 1.15rem;
+    left: 1.15rem;
+    display: flex;
+    gap: 0.45rem;
+    width: auto;
+    height: clamp(4.5rem, 11vw, 5.2rem);
+  }
+
+  .work-stack-card {
+    position: relative;
+    top: auto;
+    right: auto;
+    flex: 1 1 0;
+    width: auto;
+    height: 100%;
+    padding: 0.55rem;
+    transform: none;
+  }
+
+  .work-stack-card-food,
+  .work-stack-card-blood,
+  .work-stack-card-party {
+    right: auto;
+  }
+
+  .work-stack-card-party {
+    background: var(--work-soft);
+  }
+
+  .work-stack-card > span:first-child {
+    display: none;
+  }
+
+  .work-stack-card::before {
+    position: absolute;
+    top: 0.55rem;
+    right: 0.5rem;
+    content: "EP. " attr(data-episode);
+    font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+    font-size: 0.48rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+  }
+
+  .work-stack-card > span:last-child {
+    font-size: 1.5rem;
+  }
+
+  .work-feature {
+    top: 49%;
+    right: auto;
+    left: 50%;
+    width: min(62vw, 250px);
+    transform: translateX(-50%) rotate(2deg);
+  }
+
+  .work-feature:hover,
+  .work-feature:focus-visible {
+    transform: translateX(-50%) rotate(0) translateY(-5px);
+  }
+}
